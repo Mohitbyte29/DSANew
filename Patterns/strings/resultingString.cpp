@@ -1,6 +1,7 @@
 class Solution {
 public:
     string resultingString(string s) {
+        //* resulting string question
         string st = "";
         int n = s.size();
         for(auto ch : s){
