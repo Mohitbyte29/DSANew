@@ -8,6 +8,7 @@ int main(){
     map<char, int> mpp;
     cin >> s;
 
+    
     // pre-compute
     for(char ch : s){
         mpp[ch]++;
